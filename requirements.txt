@@ -1,0 +1,14 @@
+
+crewai[litellm]
+langgraph
+chromadb
+sentence-transformers
+pypdf
+groq
+python-dotenv
+streamlit
+fastapi
+uvicorn
+requests
+pydantic
+a2a-sdk[http-server]
